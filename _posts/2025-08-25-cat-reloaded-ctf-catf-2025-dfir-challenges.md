@@ -4,6 +4,9 @@ date: 2025-08-25
 categories: [dfir, ctf]
 tags: [dfir, ctf, medium, windows-artifacts]
 description: "A set of DFIR challenge notes from CAT Reloaded CTF 2025."
+image:
+  path: /assets/img/case-covers/cat-reloaded.webp
+  alt: "CAT Reloaded logo"
 ---
 
 This is the mirrored entry for the Medium article.

@@ -4,6 +4,9 @@ date: 2025-05-27
 categories: [osint, ctf]
 tags: [osint, ctf, medium, public-source-investigation]
 description: "OSINT challenge notes from the Global Cyber Skills Benchmark CTF 2025."
+image:
+  path: /assets/img/case-covers/benchmark-2025.webp
+  alt: "Global Cyber Skills Benchmark 2025 artwork"
 ---
 
 This is the mirrored entry for the Medium article.

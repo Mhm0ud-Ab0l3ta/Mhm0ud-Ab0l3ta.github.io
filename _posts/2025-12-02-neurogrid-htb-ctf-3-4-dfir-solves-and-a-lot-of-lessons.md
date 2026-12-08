@@ -4,6 +4,9 @@ date: 2025-12-02
 categories: [dfir, ctf]
 tags: [dfir, ctf, medium, forensic-analysis]
 description: "Three DFIR solves from HTB Neurogrid, focused on artifact triage and attack-chain reconstruction."
+image:
+  path: /assets/img/case-covers/neurogrid.webp
+  alt: "Hack The Box Neurogrid Human-Only event artwork"
 ---
 
 This is the mirrored entry for the Medium article.

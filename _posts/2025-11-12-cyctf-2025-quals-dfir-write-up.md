@@ -4,6 +4,9 @@ date: 2025-11-12
 categories: [dfir, ctf]
 tags: [dfir, ctf, medium, windows-forensics]
 description: "A DFIR write-up from CyCTF 2025 Quals covering Windows artefacts, persistence, and execution traces."
+image:
+  path: /assets/img/case-covers/cyctf-2025.webp
+  alt: "CyCTF 2025 Decode the Legacy artwork"
 ---
 
 This is the mirrored entry for the Medium article.

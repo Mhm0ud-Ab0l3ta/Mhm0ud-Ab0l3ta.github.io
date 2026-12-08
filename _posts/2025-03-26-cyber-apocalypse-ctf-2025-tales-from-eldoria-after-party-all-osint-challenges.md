@@ -4,6 +4,9 @@ date: 2025-03-26
 categories: [osint, ctf]
 tags: [osint, ctf, medium, attribution]
 description: "OSINT solutions from Cyber Apocalypse CTF 2025 with a focus on attribution and public-source correlation."
+image:
+  path: /assets/img/case-covers/tales-eldoria.webp
+  alt: "Cyber Apocalypse CTF 2025 Tales from Eldoria artwork"
 ---
 
 This is the mirrored entry for the Medium article.
