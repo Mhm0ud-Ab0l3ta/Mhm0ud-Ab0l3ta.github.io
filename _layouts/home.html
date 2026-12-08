@@ -1,7 +1,5 @@
 ---
 layout: default
-script_includes:
-  - spider-home
 ---
 
 {% include lang.html %}
@@ -57,8 +55,9 @@ script_includes:
     <div class="spider-web spider-web-two" aria-hidden="true"></div>
     <div class="spider-identity">
       <p class="eyebrow"><span class="status-dot"></span> DFIR // FIELD CONSOLE</p>
-      <h1 id="operator-title">M<span class="hero-cursor" aria-hidden="true">_</span></h1>
-      <p class="hero-lede">Tracing artifacts. Reconstructing timelines. Writing down what the evidence proves.</p>
+      <h1 id="operator-title">Digital Forensics</h1>
+      <span class="hero-title-accent" aria-hidden="true"></span>
+      <p class="hero-lede">Logs Don't Lie. People Do.</p>
       <div class="hero-actions">
         <a class="hero-action primary" href="#case-files">Explore case files <span aria-hidden="true">↘</span></a>
         <a class="hero-action" href="{{ '/about/' | relative_url }}">About the operator</a>
@@ -68,28 +67,29 @@ script_includes:
       </div>
     </div>
 
-    <div class="kali-console" aria-label="Interactive Kali-style terminal">
-      <div class="console-bar">
-        <div class="console-lights" aria-hidden="true"><i></i><i></i><i></i></div>
-        <span>Ab0L3TA@kali: ~/casefiles</span>
-        <span class="console-live">LIVE</span>
-      </div>
-      <div class="console-body" id="operator-console" aria-live="polite">
-        <p class="console-prompt"><span>┌──(</span><b>Ab0L3TA㉿kali</b><span>)-[</span><em>~/casefiles</em><span>]</span></p>
-        <p><span class="prompt-mark">└─$</span> whoami</p>
-        <p class="console-result">Ab0L3TA <small>// digital forensics operator</small></p>
-        <p><span class="prompt-mark">└─$</span> cat focus.txt</p>
-        <p class="console-result">DFIR / Incident Response / Challenge Authoring</p>
-        <p><span class="prompt-mark">└─$</span> ./status --live</p>
-        <p class="console-result status-line" data-terminal-text="Logs don't lie. People do.">Logs don't lie. People do.</p>
-        <div class="console-command-row">
-          <label for="console-command"><span class="prompt-mark">└─$</span><span class="visually-hidden">Terminal command</span></label>
-          <input id="console-command" type="text" inputmode="text" autocomplete="off" spellcheck="false" placeholder="type help, whoami, ls, or clear" aria-describedby="console-hint">
+    <article class="researcher-profile" aria-labelledby="researcher-profile-title">
+      <header class="researcher-profile-header">01 // RESEARCHER PROFILE</header>
+      <div class="researcher-profile-body">
+        <div class="researcher-identity">
+          <div class="researcher-monogram" aria-hidden="true">M</div>
+          <div class="researcher-identity-copy">
+            <h2 id="researcher-profile-title">Ab0L3TA</h2>
+            <p>DFIR Researcher &amp; Challenge Author</p>
+          </div>
         </div>
-        <p id="console-hint" class="console-hint">Interactive console — press Enter to run a command.</p>
-        <div id="console-output" class="console-output"></div>
+
+        <p class="researcher-bio">I investigate digital artifacts, reconstruct attack timelines, and design realistic forensic challenges. This space documents my research, technical write-ups, and lessons from the field.</p>
+
+        <div class="researcher-interests" aria-label="Research interests">
+          <span>Windows Forensics</span>
+          <span>Incident Response</span>
+          <span>Threat Hunting</span>
+          <span>Challenge Authoring</span>
+        </div>
+
+        <a class="researcher-profile-link" href="{{ '/about/' | relative_url }}">View full profile <span aria-hidden="true">↗</span></a>
       </div>
-    </div>
+    </article>
   </section>
 
   <div class="case-files-heading" id="case-files">
