@@ -154,14 +154,14 @@ body:has(.spider-hero) #panel-wrapper {
 .spider-identity h1 {
   max-width: 32rem;
   margin: 0.35rem 0 0;
-  color: #eef5fb;
+  color: #aeb9c4;
   font-family: inherit;
   font-size: clamp(2.6rem, 4.6vw, 4.4rem);
   font-weight: 800;
   line-height: 1.02;
   letter-spacing: -0.055em;
   text-wrap: balance;
-  text-shadow: 0 12px 35px rgba(0, 0, 0, 0.58);
+  text-shadow: 0 12px 35px rgba(0, 0, 0, 0.72);
 }
 
 .hero-title-accent {
@@ -270,11 +270,11 @@ body:has(.spider-hero) #panel-wrapper {
   font-weight: 900;
   line-height: 0.9;
   letter-spacing: -0.08em;
-  background: linear-gradient(112deg, #bcefff 0%, #48d8ff 24%, #167eae 45%, #082d55 63%, #61d9f8 82%, #0b4c78 100%);
+  background: linear-gradient(112deg, #7cb8b1 0%, #315f78 22%, #173e5b 46%, #0a223d 66%, #2b6173 84%, #102f4c 100%);
   background-clip: text;
   -webkit-background-clip: text;
-  -webkit-text-stroke: 1px rgba(122, 218, 245, 0.68);
-  filter: drop-shadow(0 0 7px rgba(72, 216, 255, 0.17)) drop-shadow(0 10px 15px rgba(0, 0, 0, 0.8));
+  -webkit-text-stroke: 1px rgba(84, 143, 157, 0.58);
+  filter: drop-shadow(0 0 6px rgba(70, 142, 151, 0.11)) drop-shadow(0 10px 15px rgba(0, 0, 0, 0.82));
 }
 
 .researcher-identity-copy { min-width: 0; }
